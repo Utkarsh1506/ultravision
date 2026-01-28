@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ultra Vision - Solar Energy Solutions Website
 
-## Getting Started
+A professional, modern website for Ultra Vision, a leading renewable energy and solar panel installation company. Built with Next.js, Tailwind CSS, and Framer Motion.
 
-First, run the development server:
+## ?? Features
+
+- **Responsive Design**: Mobile-first approach with full responsiveness
+- **Professional UI/UX**: Clean, bright, and sustainable design
+- **SEO Optimized**: Proper metadata and structured data
+- **Smooth Animations**: Professional animations using Framer Motion
+- **Component-Based**: Modular, reusable React components
+- **TypeScript**: Full type safety throughout
+
+## ?? Website Sections
+
+1. **Navbar** - Sticky navigation with mobile menu
+2. **Hero** - Compelling headline with CTAs
+3. **About** - Company vision and mission
+4. **Services** - Six key service offerings
+5. **Why Solar** - Benefits and statistics
+6. **Projects** - Completed installations
+7. **Sustainability** - Environmental commitment
+8. **Contact** - Form and contact info
+9. **Footer** - Links and certifications
+
+## ?? Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to see the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ?? Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js 16.1.1** - React framework
+- **React 19** - UI library
+- **Tailwind CSS 4** - Styling
+- **Framer Motion 11** - Animations
+- **Lucide React** - Icons
+- **TypeScript** - Type safety
 
-## Learn More
+## ?? Design
 
-To learn more about Next.js, take a look at the following resources:
+- **Colors**: Solar yellow (#fcd34d), clean green (#10b981), white
+- **Fonts**: Poppins (headings), Inter (body)
+- **Layout**: Mobile-first, responsive
+- **Animations**: Subtle fade-ins and transitions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ?? Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
++-- app/
+¦   +-- layout.tsx
+¦   +-- page.tsx
+¦   +-- globals.css
++-- components/
+¦   +-- Navbar.tsx
+¦   +-- Hero.tsx
+¦   +-- About.tsx
+¦   +-- Services.tsx
+¦   +-- WhySolarEnergy.tsx
+¦   +-- Projects.tsx
+¦   +-- Sustainability.tsx
+¦   +-- Contact.tsx
+¦   +-- Footer.tsx
+public/
+```
 
-## Deploy on Vercel
+## ?? Customization
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Colors**: Edit CSS variables in `src/app/globals.css`
+**Content**: Edit component files in `src/components/`
+**Add Sections**: Create new components and import in `page.tsx`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ?? Responsive Breakpoints
+
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: 1024px+
+
+## ? Highlights
+
+- Sticky navigation with smooth scrolling
+- Hero section with animated solar panels
+- Contact form with validation
+- Project showcase with hover effects
+- Sustainability commitment section
+- Social media links
+- Mobile hamburger menu
+- Professional trust indicators
+
+## ?? Contact Information
+
+- **Email**: info@ultravision.com
+- **Phone**: (555) 123-4567
+- **Address**: 123 Solar Avenue, Green City
+
+---
+
+Built with ?? for a sustainable future.
