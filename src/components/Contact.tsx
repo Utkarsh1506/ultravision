@@ -48,13 +48,13 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Phone",
-      value: "+91 99252 09033",
+      value: "+91 8511300520",
       description: "Available Monday-Friday, 9AM-6PM",
     },
     {
       icon: Mail,
       title: "Email",
-      value: "jainkarthik91@gmail.com",
+      value: "vankargovin@gmail.com",
       description: "We'll respond within 24 hours",
     },
     {
@@ -87,11 +87,11 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="py-20 md:py-32 bg-white relative overflow-hidden"
+      className="py-20 md:py-32 bg-gradient-to-br from-yellow-50 via-white to-green-50 relative overflow-hidden"
     >
       {/* Background decorative elements */}
-      <div className="absolute top-0 right-0 w-80 h-80 bg-yellow-100 rounded-full blur-3xl opacity-20 -z-10" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-20 -z-10" />
+      <div className="absolute top-0 right-0 w-80 h-80 bg-yellow-200 rounded-full blur-3xl opacity-40 -z-10" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-200 rounded-full blur-3xl opacity-40 -z-10" />
 
       <div className="container-custom">
         {/* Header */}
@@ -102,11 +102,11 @@ export default function Contact() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
-            Let's Build a Sustainable Future
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900">
+            Let's Build a <span className="text-gradient">Sustainable Future</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Contact us today for a free solar assessment and quote
+          <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto">
+            📞 Contact us today for a free solar assessment and quote
           </p>
         </motion.div>
 
@@ -289,12 +289,12 @@ export default function Contact() {
                 {/* Submit Button */}
                 <motion.button
                   type="submit"
-                  className="w-full bg-gradient-solar text-white py-4 rounded-lg font-bold hover:shadow-xl transition-shadow flex items-center justify-center gap-2 text-lg"
+                  className="w-full bg-gradient-to-r from-yellow-400 via-orange-500 to-green-500 text-white py-5 rounded-2xl font-bold hover:shadow-2xl transition-all flex items-center justify-center gap-3 text-lg shadow-lg hover:from-yellow-500 hover:via-orange-600 hover:to-green-600"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                 >
-                  <Send size={20} />
-                  Send Inquiry
+                  <Send size={24} />
+                  📨 Send Inquiry
                 </motion.button>
 
                 <p className="text-xs text-gray-500 text-center">

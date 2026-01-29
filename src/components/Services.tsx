@@ -76,8 +76,11 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="py-20 md:py-32 bg-white relative overflow-hidden"
+      className="py-20 md:py-32 bg-gradient-to-br from-white via-yellow-50 to-green-50 relative overflow-hidden"
     >
+      {/* Background decorative elements */}
+      <div className="absolute top-20 right-0 w-80 h-80 bg-yellow-200 rounded-full blur-3xl opacity-30 -z-10" />
+      <div className="absolute bottom-20 left-0 w-80 h-80 bg-green-200 rounded-full blur-3xl opacity-30 -z-10" />
       {/* Background decorative elements */}
       <div className="absolute top-0 right-0 w-80 h-80 bg-yellow-100 rounded-full blur-3xl opacity-20 -z-10" />
 

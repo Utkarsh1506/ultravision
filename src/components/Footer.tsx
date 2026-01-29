@@ -57,10 +57,10 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-gray-900 text-white relative overflow-hidden">
+    <footer className="bg-gradient-to-br from-gray-900 via-slate-900 to-gray-900 text-white relative overflow-hidden">
       {/* Background decorative elements */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-green-900/20 rounded-full blur-3xl -z-10" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-yellow-900/20 rounded-full blur-3xl -z-10" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-green-600/10 rounded-full blur-3xl -z-10" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-yellow-600/10 rounded-full blur-3xl -z-10" />
 
       {/* Main Footer Content */}
       <div className="container-custom py-16 md:py-24">
@@ -73,21 +73,24 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-full bg-gradient-solar flex items-center justify-center">
-                <Leaf className="text-white" size={24} />
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-yellow-400 via-orange-500 to-green-500 flex items-center justify-center shadow-xl">
+                <span className="text-white font-bold text-xl">UV</span>
               </div>
-              <span className="text-xl font-bold">Ultra Vision</span>
+              <div>
+                <span className="text-2xl font-bold bg-gradient-to-r from-yellow-400 to-green-400 bg-clip-text text-transparent">Ultra Vision</span>
+                <p className="text-xs text-green-400 font-semibold">Solar Energy Solutions</p>
+              </div>
             </div>
 
             <p className="text-gray-400 text-sm leading-relaxed">
-              Leading the renewable energy revolution with professional solar
+              ☀️ Leading the renewable energy revolution with professional solar
               solutions for a sustainable future.
             </p>
 
-            <div className="space-y-2">
+            <div className="space-y-3">
               <p className="text-sm font-semibold text-yellow-400">
-                Follow Us:
+                🌐 Follow Us:
               </p>
               <div className="flex gap-4">
                 {socialLinks.map((social, index) => {
@@ -96,8 +99,8 @@ export default function Footer() {
                     <motion.a
                       key={index}
                       href="#"
-                      className="text-gray-400 hover:text-yellow-400 transition-colors"
-                      whileHover={{ scale: 1.2, rotate: 5 }}
+                      className="text-gray-400 hover:text-yellow-400 transition-colors bg-gray-800 p-2 rounded-lg hover:bg-gradient-to-br hover:from-yellow-400 hover:to-green-500 hover:text-white"
+                      whileHover={{ scale: 1.15, rotate: 5 }}
                       aria-label={social.label}
                     >
                       <Icon size={20} />
@@ -174,7 +177,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom Accent */}
-      <div className="h-1 bg-gradient-solar" />
+      <div className="h-2 bg-gradient-to-r from-yellow-400 via-orange-500 to-green-500" />
     </footer>
   );
 }

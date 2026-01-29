@@ -7,8 +7,8 @@ export const siteConfig = {
     name: "Ultra Vision",
     tagline: "Powering the Future with Clean Solar Energy",
     mission: "Professional solar panel installation and renewable energy solutions",
-    phone: "+91 99252 09033",
-    email: "jainkarthik91@gmail.com",
+    phone: "+91 8511300520",
+    email: "vankargovin@gmail.com",
     address: "AT & PO, RUDARDI, DAR, SABAR KANTHA, GUJARAT - 383110",
   },
 

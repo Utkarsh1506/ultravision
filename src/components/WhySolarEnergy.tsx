@@ -54,10 +54,11 @@ export default function WhySolarEnergy() {
   return (
     <section
       id="why-solar"
-      className="py-20 md:py-32 bg-gradient-subtle relative overflow-hidden"
+      className="py-20 md:py-32 bg-gradient-to-br from-green-50 via-white to-yellow-50 relative overflow-hidden"
     >
       {/* Background decorative elements */}
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-20 -z-10" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-200 rounded-full blur-3xl opacity-40 -z-10" />
+      <div className="absolute top-20 right-0 w-80 h-80 bg-yellow-200 rounded-full blur-3xl opacity-40 -z-10" />
 
       <div className="container-custom">
         {/* Header */}
@@ -68,10 +69,10 @@ export default function WhySolarEnergy() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
-            Why Choose Solar Energy?
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900">
+            Why Choose <span className="text-gradient">Solar Energy</span>?
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto">
             Discover the compelling reasons to switch to renewable energy today
           </p>
         </motion.div>

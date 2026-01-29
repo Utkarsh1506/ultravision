@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Services from "@/components/Services";
 import WhySolarEnergy from "@/components/WhySolarEnergy";
+import Projects from "@/components/Projects";
 import Sustainability from "@/components/Sustainability";
 import Contact from "@/components/Contact";
 
@@ -12,6 +13,7 @@ export default function Home() {
       <About />
       <Services />
       <WhySolarEnergy />
+      <Projects />
       <Sustainability />
       <Contact />
     </main>
